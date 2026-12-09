@@ -1,0 +1,12 @@
+{
+  "site": "마이곰이",
+  "images": {
+    "keyEnv": "PERSONACON_KEY",
+    "magic": "NWPC1",
+    "dirs": [
+      "assets/bear-skins"
+    ],
+    "label": "그림"
+  },
+  "manifestIcons": true
+}
